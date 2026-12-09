@@ -165,6 +165,7 @@ use a trusted network or an encrypted tunnel.
 | SSH & SFTP | Public-key login, file transfer and SSH port forwarding | 8022, configurable |
 | Caddy | Serves `~/www` and hosted sites | 8080 |
 | Jellyfin | Media library with phone hardware encoding through MediaCodec | 8096 |
+| PocketFlix | Light Netflix-style player for the same Media folder; plays files as they are | 8097 |
 | Audiobookshelf | Audiobook and podcast libraries with listening progress across devices | 13378 |
 | Immich | Photo/video backup; machine learning disabled | 2283 |
 | qBittorrent | Downloads into Jellyfin’s shared Media folder | 8081 |
@@ -216,6 +217,7 @@ each module card, and the phone app on each app.
 | Wi-Fi repeater | 10–30 MB | medium | Grows with the traffic of the devices on its network. |
 | Network tools | about 5 MB | low | Scans and speed tests run only when you start them. |
 | Jellyfin | 200–450 MB | high | Light when your devices play files as they are. Converting video decodes it in software and can use every core. |
+| PocketFlix | 20–60 MB | low | Sends files as they are; making a thumbnail for a new video briefly uses one core. |
 | Audiobookshelf | 115–125 MB | low | Direct playback uses little CPU. Scans and audio conversion can use more. |
 | qBittorrent | 40–150 MB | medium | Grows with the number of active torrents. Checking a finished download is busy for a moment. |
 | aria2 | 10–30 MB | low | Grows with the number of active torrents; no web page of its own to keep in memory. |

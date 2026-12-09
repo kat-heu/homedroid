@@ -2331,7 +2331,7 @@ const MODULE_LOGOS = new Set([
   'qbittorrent', 'radarr', 'seerr', 'sonarr', 'stalwart', 'syncthing', 'tailscale', 'vaultwarden',
 ]);
 const MODULE_GLYPHS = new Map([
-  ['ai', 'sparkle'], ['aria2', 'download'], ['camera', 'camera'], ['n8n', 'flow'], ['network', 'net'],
+  ['ai', 'sparkle'], ['aria2', 'download'], ['pocketflix', 'video'], ['camera', 'camera'], ['n8n', 'flow'], ['network', 'net'],
   ['repeater', 'wifi'], ['solver', 'shield'], ['ssh', 'terminal'], ['tunnel', 'cloud'],
   ['web', 'globe'], ['wol', 'power'],
 ]);
@@ -2412,6 +2412,11 @@ const localizedModules = {
     en: {description: 'Share files with links and file requests, manage accounts with per-folder access, and use WebDAV.', note: 'Indexing and thumbnail generation increase CPU use after large uploads.'},
     'pt-BR': {description: 'Compartilhe arquivos por links e solicitações, gerencie contas com acesso por pasta e use WebDAV.', note: 'A indexação e a criação de miniaturas aumentam o uso da CPU após envios grandes.'},
     ar: {description: 'شارك الملفات عبر الروابط والطلبات، وأدر الحسابات بصلاحيات لكل مجلد، واستخدم WebDAV.', note: 'تزداد حمولة المعالج أثناء الفهرسة وإنشاء الصور المصغّرة بعد رفع ملفات كبيرة.'},
+  },
+  pocketflix: {
+    en: {description: 'A light, Netflix-style player for the shared Media folder: continue watching, up next, seasons, search and subtitles. Plays files as they are, so the phone stays cool.', note: 'Sends files as they are; making a thumbnail for a new video briefly uses one core.'},
+    'pt-BR': {description: 'Um player leve, no estilo Netflix, para a pasta Media compartilhada: continuar assistindo, próximo episódio, temporadas, busca e legendas. Reproduz os arquivos como estão, então o telefone não esquenta.', note: 'Envia os arquivos como estão; criar a miniatura de um vídeo novo usa um núcleo por pouco tempo.'},
+    ar: {description: 'مشغّل خفيف بأسلوب Netflix لمجلد Media المشترك: متابعة المشاهدة، الحلقة التالية، المواسم، البحث والترجمات. يشغّل الملفات كما هي، فيبقى الهاتف باردًا.', note: 'يرسل الملفات كما هي؛ إنشاء صورة مصغّرة لفيديو جديد يستخدم نواة واحدة لفترة قصيرة.'},
   },
   minecraft: {
     en: {description: 'Host a Minecraft Java Edition server with Paper. Pick a Paper version, accept the Minecraft EULA from the module card, turn it on, and join this phone on TCP port 25565 with a matching Java Edition client.', note: 'World generation raises CPU use. The Java heap is 1 GB by default; change it in the server settings.'},
